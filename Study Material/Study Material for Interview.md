@@ -540,4 +540,4 @@
 
 ---
 
-> **Interview tip:** Commands are reference examples. Replace `domain.com`, `DC01`, scope IDs and service account names with values from your environment. Run administrative or state-changing commands only with appropriate permissions and change control.
+> **Tip:** Commands are reference examples. Replace `domain.com`, `DC01`, scope IDs and service account names with values from your environment. Run administrative or state-changing commands only with appropriate permissions and change control.
