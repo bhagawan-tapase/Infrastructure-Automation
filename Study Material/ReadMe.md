@@ -45,7 +45,7 @@ Each topic follows an easy-to-revise structure:
 
 ## 📖 Read the Study Notes
 
-➡️ **[Open Complete Interview Study Material](Study%20Material%20for%20interview.md)**
+➡️ **[Open Complete Interview Study Material](./Study%20Material%20for%20interview.md)**
 
 ## 🛠️ Useful Windows Administration Commands
 
